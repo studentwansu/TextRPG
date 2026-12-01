@@ -4,7 +4,7 @@ Java 과제로 진행한 텍스트 기반 RPG 게임입니다.
 
 > 🎮 **게임의 세계관과 상세한 시스템 설명이 궁금하신가요?**
 >
-> 👉 **[[프로젝트 Wiki 페이지에서 더 자세한 내용을 확인해보세요!](Wiki_링크를_여기에_붙여넣으세요)](https://github.com/studentwansu/TextRPG/wiki/%EA%B2%8C%EC%9E%84-%EC%86%8C%EA%B0%9C-%EB%B0%8F-%EA%B0%80%EC%9D%B4%EB%93%9C)**
+> 👉 **[프로젝트 Wiki 페이지에서 더 자세한 내용을 확인해보세요!](https://github.com/studentwansu/TextRPG/wiki/%EA%B2%8C%EC%9E%84-%EC%86%8C%EA%B0%9C-%EB%B0%8F-%EA%B0%80%EC%9D%B4%EB%93%9C)**
 
 ---
 
